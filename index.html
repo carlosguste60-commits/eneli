@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Guía informativa sobre el turismo en Cali, Colombia. Conozca su cultura, gastronomía y sitios emblemáticos.">
+    <title>Turismo en Cali | Guía Informativa Cultural</title>
+    
+    <style>
+        /* CSS INTEGRADO */
+        :root {
+            --primary-color: #1a3a5a;
+            --secondary-color: #f4f7f6;
+            --text-color: #333333;
+            --accent-color: #d4af37;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--white);
+        }
+
+        /* Navegación */
+        header {
+            background-color: var(--white);
+            border-bottom: 1px solid #eaeaea;
+            padding: 1rem 5%;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-weight: bold;
+            font-size: 1.4rem;
+            color: var(--primary-color);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text-color);
+            margin-left: 20px;
+            font-size: 0.9rem;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--primary-color);
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 80px 5%;
+            background: linear-gradient(rgba(26, 58, 90, 0.05), rgba(26, 58, 90, 0.05)), url('https://images.unsplash.com/photo-1598048145816-42512020263f?auto=format&fit=crop&q=80&w=1200') no-repeat center center/cover;
+            text-align: center;
+            min-height: 400px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            max-width: 700px;
+            margin: 0 auto;
+            font-size: 1.1rem;
+        }
+
+        /* Secciones de Contenido */
+        .container {
+            padding: 60px 5%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .section-title h2 {
+            font-size: 2rem;
+            color: var(--primary-color);
+            position: relative;
+            display: inline-block;
+            padding-bottom: 10px;
+        }
+
+        .section-title h2::after {
+            content: '';
+            width: 50px;
+            height: 3px;
+            background: var(--accent-color);
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        /* Grid de Turismo */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            border: 1px solid #eee;
+            border-radius: 4px;
+            overflow: hidden;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+        }
+
+        .card-img {
+            height: 200px;
+            background-color: #ddd;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .card-content h3 {
+            margin-bottom: 10px;
+            color: var(--primary-color);
+        }
+
+        /* Footer Político */
+        footer {
+            background-color: var(--secondary-color);
+            padding: 40px 5%;
+            text-align: center;
+            border-top: 1px solid #eaeaea;
+            font-size: 0.85rem;
+        }
+
+        .legal-links {
+            margin-top: 20px;
+        }
+
+        .legal-links a {
+            margin: 0 10px;
+            color: #666;
+            text-decoration: none;
+        }
+
+        /* Responsividad */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 1.8rem; }
+            nav { display: none; } /* En un diseño real usaríamos un menú hamburguesa */
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">CaliInforma</div>
+        <nav>
+            <a href="#historia">Historia</a>
+            <a href="#lugares">Lugares</a>
+            <a href="#cultura">Cultura</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Descubra la Riqueza Cultural de Cali</h1>
+        <p>Un análisis detallado sobre los puntos turísticos, la evolución urbana y la herencia social de la capital del Valle del Cauca.</p>
+    </section>
+
+    <main class="container">
+        
+        <section id="historia" class="section-title">
+            <h2>Contexto Histórico y Geográfico</h2>
+            <p style="margin-top: 20px; text-align: justify;">
+                Santiago de Cali, fundada en 1536, se sitúa como uno de los centros económicos y culturales más importantes del suroccidente colombiano. Su ubicación en el Valle del Río Cauca le otorga una biodiversidad única y un clima cálido constante, factores que han moldeado la hospitalidad de su gente y el desarrollo de sus espacios públicos.
+            </p>
+        </section>
+
+        <section id="lugares" class="grid">
+            <article class="card">
+                <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1599146142095-827419829f27?auto=format&fit=crop&q=80&w=400');"></div>
+                <div class="card-content">
+                    <h3>Cristo Rey</h3>
+                    <p>Monumento emblemático situado en el Cerro de los Cristales. Ofrece una vista panorámica de 360 grados sobre la extensión urbana de la ciudad.</p>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1582255334200-0391694f2754?auto=format&fit=crop&q=80&w=400');"></div>
+                <div class="card-content">
+                    <h3>Barrio San Antonio</h3>
+                    <p>El epicentro histórico de Cali. Se caracteriza por su arquitectura colonial, calles empedradas y una oferta gastronómica artesanal de alto nivel.</p>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1518116515239-0820087790b9?auto=format&fit=crop&q=80&w=400');"></div>
+                <div class="card-content">
+                    <h3>Bulevar del Río</h3>
+                    <p>Un espacio de renovación urbana que integra el Río Cali con la zona administrativa, ideal para caminatas informativas sobre la flora local.</p>
+                </div>
+            </article>
+        </section>
+
+        <section id="cultura" style="margin-top: 60px;">
+            <div class="section-title">
+                <h2>Cultura y Tradición</h2>
+            </div>
+            <div style="background: var(--secondary-color); padding: 30px; border-radius: 4px;">
+                <p>La identidad de Cali está intrínsecamente ligada a la música y la danza, específicamente la salsa, reconocida como Patrimonio Cultural Inmaterial de la Nación. Sin embargo, su oferta se extiende a museos de arte moderno como el Museo La Tertulia y festivales de música del pacífico como el Petronio Álvarez.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Blog Informativo Cali. Contenido con fines educativos y de divulgación turística.</p>
+        <div class="legal-links">
+            <a href="#">Política de Privacidad</a>
+            <a href="#">Términos de Uso</a>
+            <a href="#">Contacto</a>
+        </div>
+    </footer>
+
+    <script>
+        // JS para mejorar la interacción sin afectar la carga
+        document.addEventListener('DOMContentLoaded', () => {
+            console.log("Página informativa de Cali cargada correctamente.");
+            
+            // Suavizar el scroll para los enlaces de navegación
+            const links = document.querySelectorAll('nav a');
+            links.forEach(link => {
+                link.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    const targetId = link.getAttribute('href');
+                    document.querySelector(targetId).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>
